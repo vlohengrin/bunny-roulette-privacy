@@ -15,12 +15,49 @@
 <p><strong>App:</strong> Bunny Roulette (토끼룰렛 / うさぎルーレット)<br>
 <strong>Package:</strong> com.lohen.bunnyroulette<br>
 <strong>Developer:</strong> Lohen Entertainment<br>
-<strong>Effective date:</strong> November 26, 2026</p>
+<strong>Effective date:</strong> December 27, 2026</p>
 <nav><a href="#en">English</a><a href="#ja">日本語</a><a href="#ko">한국어</a></nav>
 
 <section id="en">
 <h2>English</h2>
-<p>This app is a simple offline party game. We do not ask you to create an account, and we do not collect, store or share your name, email address, contacts, photos, location or other personal information ourselves.</p>
+<p>You can play Bunny Roulette on your own without connecting to our game server. From version 2.0.0 the app also has an online co-op mode. The online sections below apply to version 2.0.0 and later.</p>
+<p>The information listed under "What is sent to the server in co-op" is sent to the developer's game server only after you tap the co-op button on the main screen. If you never tap it, the app does not connect to our game server. We do not ask you to enter your name, email address or phone number.</p>
+<h3>What is stored on your device</h3>
+<p>Your game records and settings are stored on your device. When you open co-op, a random device ID is also created and stored, and your co-op nickname and best co-op score are stored there too.</p>
+<h3>What is sent to the server in co-op</h3>
+<p>The app connects as soon as you tap the co-op button, even if you then choose to play with bots.</p>
+<ul>
+<li>An anonymous account: the random device ID created by the app and an account number assigned by the server. The account is created automatically the first time the app connects.</li>
+<li>A name: the server first gives your account an automatic name. If you tap "NEW NICK" in the co-op settings, the nickname made by the app (for example, "Bunny" followed by a letter and three digits) is sent and used instead. You cannot type your own text.</li>
+<li>What you do in co-op: creating a room, the room code you enter, quick match requests, the animal you choose, preset reactions, and your moves during a round (which tooth you press, sniff or mark). There is no free-text chat.</li>
+<li>Reports (who was reported, the reason and the time) and the list of players you block</li>
+<li>The IP address used for the connection. To stop large numbers of new accounts from being created at once, and when you join a room, the server uses an altered (hashed) value of the IP address, which is kept only in memory for up to 48 hours.</li>
+</ul>
+<h3>What other players can see</h3>
+<p>Players in the same room or round can see your name, your preset reactions and your moves. The app also receives the account numbers of the players in the room or round, which it needs for reports and blocks. Up to four players can be in a room.</p>
+<h3>Why we use this information</h3>
+<p>To provide the co-op mode, to prevent abuse, and to handle reports and blocks. We do not sell this information.</p>
+<h3>Service providers and transfers</h3>
+<ul>
+<li>Connections to the game server are encrypted (wss/https).</li>
+<li>Online connections are relayed by Cloudflare through Cloudflare Tunnel. Cloudflare processes IP addresses under its own policy while relaying them.</li>
+<li>The game server is operated by the developer and may be located outside the country where you live.</li>
+</ul>
+<h3>Retention and deletion</h3>
+<ul>
+<li>To delete your data in the app, tap the co-op button, wait until the app is connected, then tap "SETTINGS", "DELETE DATA" and "YES". This deletes your account, name and block list on the server, and reports made about you. For reports you sent, the mark showing who sent them is removed and the report is kept.</li>
+<li>If an error message appears instead of "DATA DELETED", the data on the server may not have been deleted. In that case, please contact us at the address below.</li>
+<li>If you open co-op again after deleting, a new anonymous account is created.</li>
+<li>Records of finished co-op rounds (moves and results) are saved without account numbers or names. Records older than 7 days are deleted when a later co-op round finishes.</li>
+<li>There is no fixed period after which accounts, names, block lists and reports are deleted automatically. They are kept until you delete them or ask us to delete them, except for the reports you sent as described above.</li>
+<li>Backup copies of the server are deleted after 14 days. Deleted data may remain in backups until then.</li>
+<li>Uninstalling the app does not delete the data on the server. Please use the button above before uninstalling, or send us a request.</li>
+</ul>
+<h3 id="delete">Deletion requests</h3>
+<p>If you have already uninstalled the app, send your deletion request to <a href="mailto:firstrabbbit@gmail.com">firstrabbbit@gmail.com</a> and include your name as shown in the co-op room or on the result screen, and roughly the date you last played co-op.</p>
+<p>We delete the data after checking that these details match the records on the server. If they do not match, or the records may belong to another player, we do not delete them and will ask you for more details.</p>
+<p>We will not ask for a password or an identity document. It may be difficult to identify your account from this information alone.</p>
+<p>What may remain after deletion is the reports you sent with the sender mark removed, round records without account numbers, and backup copies for up to 14 days.</p>
 <h3>Advertising (Google AdMob)</h3>
 <p>The app shows banner ads provided by Google AdMob. To show and measure ads, Google may collect and process information such as your device's advertising ID, IP address, device and app information, and ad interaction data. This is handled by Google under its own policies:</p>
 <ul>
@@ -38,7 +75,44 @@
 
 <section id="ja">
 <h2>日本語</h2>
-<p>本アプリはシンプルなオフラインのパーティーゲームです。アカウント登録は不要で、当方がお名前、メールアドレス、連絡先、写真、位置情報などの個人情報を収集、保存、共有することはありません。</p>
+<p>Bunny Roulette は、当方のゲームサーバーに接続せずにひとりで遊べます。バージョン 2.0.0 からは、オンラインの協力プレイもあります。以下のオンラインに関する項目は、バージョン 2.0.0 以降に適用されます。</p>
+<p>「協力プレイでサーバーへ送信する情報」に記載した情報は、メイン画面の協力プレイ（CO-OP）ボタンをタップした後にのみ、開発者のゲームサーバーへ送信されます。一度もタップしなければ、アプリが当方のゲームサーバーに接続することはありません。お名前、メールアドレス、電話番号の入力をお願いすることはありません。</p>
+<h3>お使いの端末に保存する情報</h3>
+<p>ゲームの記録と設定は、お使いの端末に保存されます。協力プレイを開くと、ランダムな端末 ID も作成して保存し、協力プレイ用のニックネームと最高記録も端末に保存します。</p>
+<h3>協力プレイでサーバーへ送信する情報</h3>
+<p>協力プレイのボタンをタップすると、その後にボットとのプレイを選ぶ場合でも、すぐにサーバーへ接続します。</p>
+<ul>
+<li>匿名アカウント: アプリが作成するランダムな端末 ID と、サーバーが割り当てるアカウント番号。アカウントは最初の接続時に自動で作成されます。</li>
+<li>名前: 最初はサーバーがアカウントに自動で名前を付けます。協力プレイの設定で「新しい名前（NEW NICK）」をタップすると、アプリが作ったニックネーム（例:「Bunny」のあとに英字1文字と数字3桁）が送信され、代わりに使用されます。ご自身で文字を入力することはできません。</li>
+<li>協力プレイでの操作: 部屋の作成、入力した部屋コード、クイックマッチの申し込み、選んだ動物、定型のリアクション、プレイ中の操作（押す歯、においをかぐ歯、印を付ける歯）。自由に文章を書けるチャットはありません。</li>
+<li>通報（通報した相手、理由、日時）と、ブロックしたプレイヤーのリスト</li>
+<li>接続に使用する IP アドレス。新しいアカウントが一度に大量に作られるのを防ぐため、また部屋に入るときに、サーバーは IP アドレスを変換した値（ハッシュ値）を使用します。この値は最長48時間、メモリ上にのみ保持します。</li>
+</ul>
+<h3>他のプレイヤーに表示される情報</h3>
+<p>同じ部屋やプレイのプレイヤーには、名前、定型のリアクション、プレイ中の操作が表示されます。また、通報とブロックに必要なため、アプリは同じ部屋やプレイにいるプレイヤーのアカウント番号も受信します。1つの部屋には最大4人が入れます。</p>
+<h3>利用目的</h3>
+<p>協力プレイの提供、不正利用の防止、通報とブロックへの対応のためです。この情報を販売することはありません。</p>
+<h3>業務委託先と情報の移転</h3>
+<ul>
+<li>ゲームサーバーとの通信は暗号化されます（wss/https）。</li>
+<li>オンライン接続は、Cloudflare Tunnel を通じて Cloudflare が中継します。Cloudflare は、中継の際に自社のポリシーに基づいて IP アドレスを処理します。</li>
+<li>ゲームサーバーは開発者が運営しており、お住まいの国の外に置かれている場合があります。</li>
+</ul>
+<h3>保存期間と削除</h3>
+<ul>
+<li>アプリで削除するには、協力プレイのボタンをタップし、接続されるのを待ってから、「設定（SETTINGS）」、「データ削除（DELETE DATA）」、「はい（YES）」の順にタップしてください。サーバー上のアカウント、名前、ブロックリストと、お客様に対する通報が削除されます。お客様が送った通報は、送信者の表示を消したうえで保管します。</li>
+<li>「データを削除しました（DATA DELETED）」ではなくエラーが表示された場合は、サーバー上のデータが削除されていない可能性があります。その場合は下記の連絡先までご連絡ください。</li>
+<li>削除した後に協力プレイをもう一度開くと、新しい匿名アカウントが作成されます。</li>
+<li>終了した協力プレイの記録（操作と結果）は、アカウント番号や名前を含めずに保存します。7日を過ぎた記録は、その後に協力プレイが終了したときに削除されます。</li>
+<li>アカウント、名前、ブロックリスト、通報には、自動で削除される期間を定めていません。上記のお客様が送った通報を除き、お客様が削除するか、削除をご依頼いただくまで保管します。</li>
+<li>サーバーのバックアップは14日後に削除されます。削除したデータは、それまでバックアップに残る場合があります。</li>
+<li>アプリをアンインストールしても、サーバー上のデータは削除されません。アンインストールする前に上記のボタンをご利用いただくか、削除をご依頼ください。</li>
+</ul>
+<h3 id="delete-ja">削除のご依頼</h3>
+<p>すでにアプリをアンインストールした場合は、<a href="mailto:firstrabbbit@gmail.com">firstrabbbit@gmail.com</a> に削除をご依頼のうえ、協力プレイの部屋または結果画面に表示されていたご自身の名前と、最後に協力プレイで遊んだおおよその日付をお書きください。</p>
+<p>サーバーの記録と一致するかを確認したうえで削除します。一致しない場合や、他のプレイヤーの記録である可能性がある場合は、削除せずに追加でお伺いします。</p>
+<p>パスワードや身分証明書をお願いすることはありません。これらの情報だけでは、お客様のアカウントの特定が難しい場合があります。</p>
+<p>削除後に残る可能性があるのは、送信者の表示を消したお客様送信の通報、アカウント番号を含まないプレイの記録、最長14日間のバックアップの複製です。</p>
 <h3>広告（Google AdMob）</h3>
 <p>本アプリは Google AdMob によるバナー広告を表示します。広告の表示と効果測定のため、Google が広告 ID、IP アドレス、端末やアプリの情報、広告の操作情報などを収集・処理する場合があります。これらは Google のポリシーに基づいて取り扱われます。</p>
 <ul>
@@ -56,7 +130,44 @@
 
 <section id="ko">
 <h2>한국어</h2>
-<p>이 앱은 간단한 오프라인 파티 게임입니다. 회원가입이 필요 없으며, 개발자가 이름, 이메일 주소, 연락처, 사진, 위치 등 개인정보를 직접 수집·저장·공유하지 않습니다.</p>
+<p>토끼룰렛은 개발자의 게임 서버에 접속하지 않고 혼자 할 수 있는 게임입니다. 2.0.0 버전부터는 온라인 협동도 있습니다. 아래의 온라인 관련 내용은 2.0.0 버전부터 적용됩니다.</p>
+<p>'협동에서 서버로 보내는 것'의 정보는 첫 화면의 협동(CO-OP) 단추를 누른 뒤에만 개발자의 게임 서버로 보냅니다. 한 번도 누르지 않으면 앱은 개발자의 게임 서버에 접속하지 않습니다. 이름, 이메일 주소, 전화번호의 입력을 요청하지 않습니다.</p>
+<h3>기기에 저장하는 것</h3>
+<p>게임 기록과 설정은 이용자의 기기에 저장됩니다. 협동을 열면 무작위 기기 ID 도 만들어 저장하며, 협동에서 쓰는 닉네임과 협동 최고 기록도 기기에 저장합니다.</p>
+<h3>협동에서 서버로 보내는 것</h3>
+<p>협동 단추를 누르면 바로 서버에 접속합니다. 그 뒤에 봇과 함께 하기를 골라도 같습니다.</p>
+<ul>
+<li>익명 계정: 앱이 만든 무작위 기기 ID 와 서버가 정하는 계정 번호. 계정은 처음 접속할 때 자동으로 만들어집니다.</li>
+<li>이름: 처음에는 서버가 계정에 이름을 자동으로 붙입니다. 협동 설정에서 '새 닉네임(NEW NICK)'을 누르면 앱이 만든 닉네임(예: 'Bunny' 뒤에 영문 1자와 숫자 3자)을 보내 대신 사용합니다. 글자를 직접 입력할 수는 없습니다.</li>
+<li>협동에서 하는 조작: 방 만들기, 입력한 방 코드, 빠른 매칭 신청, 고른 동물, 정해진 반응 표시, 판 안의 조작(누르거나 냄새 맡거나 표시한 이빨). 글을 자유롭게 쓰는 채팅은 없습니다.</li>
+<li>신고(신고 대상, 이유, 시각)와 차단한 이용자 목록</li>
+<li>접속에 사용되는 IP 주소. 새 계정을 한꺼번에 많이 만드는 것을 막을 때와 방에 들어갈 때 서버가 IP 주소를 변환한 값(해시)을 사용하며, 이 값은 최대 48시간 동안 메모리에만 둡니다.</li>
+</ul>
+<h3>다른 이용자에게 보이는 것</h3>
+<p>같은 방이나 판의 이용자에게는 이름, 정해진 반응 표시, 판 안의 조작이 보입니다. 신고와 차단에 필요하므로 앱은 같은 방이나 판에 있는 이용자의 계정 번호도 받습니다. 한 방에는 최대 4명이 들어갈 수 있습니다.</p>
+<h3>이용 목적</h3>
+<p>협동 기능의 제공, 부정 이용 방지, 신고와 차단의 처리를 위해 사용합니다. 이 정보를 판매하지 않습니다.</p>
+<h3>처리 위탁과 전송</h3>
+<ul>
+<li>게임 서버와의 접속은 암호화(wss/https)됩니다.</li>
+<li>온라인 접속은 Cloudflare Tunnel 을 통해 Cloudflare 가 중계합니다. Cloudflare 는 중계하면서 자체 정책에 따라 IP 주소를 처리합니다.</li>
+<li>게임 서버는 개발자가 직접 운영하며, 이용자가 사는 나라 밖에 있을 수 있습니다.</li>
+</ul>
+<h3>보관과 삭제</h3>
+<ul>
+<li>앱에서 지우려면 협동 단추를 누르고 접속될 때까지 기다린 뒤 '설정(SETTINGS)', '데이터 삭제(DELETE DATA)', '예(YES)'를 차례로 누르세요. 서버의 계정, 이름, 차단 목록과 본인에 대한 신고가 삭제됩니다. 본인이 보낸 신고는 보낸 사람 표시를 지우고 보관합니다.</li>
+<li>'데이터를 지웠어요(DATA DELETED)' 대신 오류가 표시되면 서버의 자료가 지워지지 않았을 수 있습니다. 이 경우에는 아래 연락처로 알려 주세요.</li>
+<li>지운 뒤에 협동을 다시 열면 새 익명 계정이 만들어집니다.</li>
+<li>끝난 협동 판의 기록(조작과 결과)은 계정 번호와 이름 없이 저장합니다. 7일이 지난 기록은 그 뒤에 협동 판이 끝날 때 삭제됩니다.</li>
+<li>계정, 이름, 차단 목록, 신고에는 자동으로 삭제되는 기간이 정해져 있지 않습니다. 위에 적은 본인이 보낸 신고를 빼고, 직접 지우거나 삭제를 요청할 때까지 보관합니다.</li>
+<li>서버의 백업 사본은 14일 뒤 삭제됩니다. 지운 자료는 그때까지 백업에 남을 수 있습니다.</li>
+<li>앱을 삭제해도 서버의 자료는 지워지지 않습니다. 앱을 삭제하기 전에 위 단추를 사용하거나 삭제를 요청해 주세요.</li>
+</ul>
+<h3 id="delete-ko">삭제 요청</h3>
+<p>앱을 이미 삭제했다면 <a href="mailto:firstrabbbit@gmail.com">firstrabbbit@gmail.com</a> 로 삭제를 요청하면서 협동 방이나 결과 화면에 보이던 본인의 이름과 마지막으로 협동을 한 날짜(대략)를 적어 주세요.</p>
+<p>서버의 기록과 맞는지 확인한 뒤 삭제합니다. 맞지 않거나 다른 이용자의 기록일 수 있으면 삭제하지 않고 더 여쭙니다.</p>
+<p>비밀번호나 신분증은 요청하지 않습니다. 이 정보만으로는 해당 계정을 확인하기 어려울 수 있습니다.</p>
+<p>삭제한 뒤에 남을 수 있는 것은 보낸 사람 표시를 지운 본인이 보낸 신고, 계정 번호가 없는 판 기록, 최대 14일 동안의 백업 사본입니다.</p>
 <h3>광고 (Google AdMob)</h3>
 <p>이 앱은 Google AdMob 배너 광고를 표시합니다. 광고 표시와 성과 측정을 위해 Google이 광고 ID, IP 주소, 기기 및 앱 정보, 광고 상호작용 정보 등을 수집·처리할 수 있으며, 이는 Google의 정책에 따라 처리됩니다.</p>
 <ul>
